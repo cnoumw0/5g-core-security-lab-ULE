@@ -1,0 +1,9 @@
+IMAGE                                                  ID             DISK USAGE   CONTENT SIZE   EXTRA
+dockersamples/labspace-cleaner:v0.27.1                 b4e881d13ae1        196MB         45.2MB   U    
+dockersamples/labspace-configurator:v0.27.1            02e1246d68b9        486MB          122MB   U    
+dockersamples/labspace-host-port-republisher:v0.27.1   52e4853cb2e2        364MB         91.7MB   U    
+dockersamples/labspace-interface:v0.27.1               6289643a1a5e        201MB         49.2MB        
+dockersamples/labspace-workspace-node:v0.27.1          da2d1b2a7555       2.49GB          615MB   U    
+hello-world:latest                                     11a3eb1597e8       21.8kB         9.49kB   U    
+mikesir87/docker-socket-proxy:v1.3.1                   d4c529c56754        176MB           40MB   U    
+ubuntu:latest                                          065aa8626841        161MB         45.9MB   U    

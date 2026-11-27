@@ -1,8 +1,8 @@
 # 01. Verificación del entorno de trabajo
 
-**Proyecto:** Seguridad de núcleos 5G desplegados con Docker (Open5GS + UERANSIM)
-**Fase:** Preparación (Día 1)
-**Estado:** Entorno verificado; falta comprobar el funcionamiento de Docker (documento 02)
+**Proyecto:** Seguridad de núcleos 5G desplegados con Docker (Open5GS + UERANSIM)  
+**Fase:** Preparación (Día 1)  
+**Estado:** Completado. Todos los comandos son de solo lectura y no modifican el sistema.  
 
 ---
 
@@ -50,7 +50,6 @@ stat -fc %T /sys/fs/cgroup
 | `stat -fc %T /sys/fs/cgroup` | Tipo de sistema de ficheros de cgroups (indica su versión) |
 
 > **Captura recomendada:** terminal con la salida completa de los comandos.
-> Guardar como `img/01-entorno-salida.png`.
 >
 > ![Salida de los comandos de verificación del entorno](img/01-entorno-salida.png)
 

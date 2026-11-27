@@ -1,8 +1,8 @@
 # 02. Comprobación de Docker y requisitos de red
 
-**Proyecto:** Seguridad de núcleos 5G desplegados con Docker (Open5GS + UERANSIM)
-**Fase:** Preparación (Día 1)
-**Estado:** Completado. Todos los comandos son de solo lectura y no modifican el sistema.
+**Proyecto:** Seguridad de núcleos 5G desplegados con Docker (Open5GS + UERANSIM)  
+**Fase:** Preparación (Día 1)  
+**Estado:** Completado. Todos los comandos son de solo lectura y no modifican el sistema.  
 
 ---
 
@@ -48,10 +48,13 @@ sysctl net.ipv4.ip_forward
 | `ls -l /dev/net/tun` | Muestra los permisos del dispositivo TUN |
 | `sysctl net.ipv4.ip_forward` | Muestra el valor del reenvío de paquetes IPv4 (1 = activado) |
 
-> **Captura recomendada:** terminal con la salida de `id` y de `docker info`.
-> Guardar como `img/02-docker-info.png`.
+> **Captura recomendada:** terminal con la salida de `id` 
+> ![Salida de id ](img/02-docker-data.png)
 >
-> ![Salida de id y docker info](img/02-docker-info.png)
+> y de `docker info`.  
+> 
+> ![Salida de docker info](img/02-docker-info.png)
+> 
 
 ## 5. Resultados
 
@@ -70,8 +73,8 @@ sysctl net.ipv4.ip_forward
 | Swarm | inactivo |
 | Live Restore | desactivado |
 | Cortafuegos | `iptables+firewalld` |
-| Contenedores existentes | 10, todos detenidos |
-| Imágenes existentes | 8 |
+| Contenedores existentes (antes de la limpieza del documento 03) | 10, todos detenidos |
+| Imágenes existentes (antes de la limpieza del documento 03) | 8 |
 | `/dev/net/tun` | `crw-rw-rw-` (existe y es accesible para todos los usuarios) |
 | `net.ipv4.ip_forward` | 1 |
 
@@ -88,7 +91,7 @@ sysctl net.ipv4.ip_forward
 1. **El usuario pertenece al grupo `docker`.** Como se explicó en los conceptos, esto equivale a tener privilegios de administrador sobre el equipo. Es habitual en entornos de laboratorio, pero es un riesgo que debe documentarse en la matriz de hallazgos.
 2. **Entre las opciones de seguridad del daemon solo aparecen `seccomp` y `cgroupns`.** No aparece `selinux`, lo que sugiere que Docker no está aplicando el etiquetado de SELinux a los contenedores aunque el sistema esté en modo *Enforcing*. Tampoco aparecen `userns` (remapeo de usuarios) ni `rootless`, por lo que el usuario *root* dentro de un contenedor equivale al *root* del equipo en cuanto a identidad. Hay que confirmarlo con una prueba (por ejemplo, mirando el contexto SELinux de un proceso de contenedor) antes de afirmarlo en el informe.
 3. **Live Restore desactivado** y **registro de logs `json-file` sin límite configurado visible**: son aspectos que Docker Bench suele revisar.
-4. **Existen contenedores e imágenes de pruebas anteriores** (por ejemplo `ubuntu`, `hello-world` y componentes de `labspace`). Para que la línea base sea limpia y reproducible, y para que Trivy no mezcle imágenes ajenas a la práctica, conviene decidir si se eliminan antes de empezar. No se ha borrado nada.
+4. **Existen contenedores e imágenes de pruebas anteriores** (por ejemplo `ubuntu`, `hello-world` y componentes de `labspace`). Para que la línea base sea limpia y reproducible, y para que Trivy no mezcle imágenes ajenas a la práctica, conviene decidir si se eliminan antes de empezar. En este documento no se borró nada; la limpieza se realizó después y se documenta en `03-limpieza-docker.md`.
 
 ## 7. Restauración
 
@@ -100,4 +103,4 @@ Ninguno.
 
 ## 9. Siguiente paso
 
-Documento 03: localizar la configuración de despliegue con Docker de Open5GS, revisarla antes de ejecutarla, desplegar el núcleo con UERANSIM y registrar un equipo de usuario (UE) para obtener la línea base.
+Documento 03: dejar Docker limpio (sin contenedores, imágenes ni volúmenes de laboratorios anteriores) antes de empezar el despliegue, guardando antes una copia del estado inicial.

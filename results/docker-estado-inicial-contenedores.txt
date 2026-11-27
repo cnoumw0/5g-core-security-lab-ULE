@@ -1,0 +1,11 @@
+CONTAINER ID   IMAGE                                                  COMMAND                  CREATED       STATUS                     PORTS     NAMES
+53c935ac5a85   ubuntu                                                 "bash"                   12 days ago   Exited (0) 12 days ago               amazing_shtern
+e5411808cc1f   ubuntu                                                 "/bin/bash"              12 days ago   Exited (0) 12 days ago               recursing_matsumoto
+2f9806cf8929   dockersamples/labspace-configurator:v0.27.1            "./setup.sh"             12 days ago   Exited (0) 12 days ago               labspace-configurator-1
+cfb2ac7edbcc   hello-world                                            "/hello"                 2 weeks ago   Exited (0) 2 weeks ago               funny_haibt
+d660bb5f4729   dockersamples/labspace-host-port-republisher:v0.27.1   "docker-entrypoint.s…"   4 weeks ago   Exited (128) 11 days ago             labspace-host-republisher-1
+f0625c9908a5   dockersamples/labspace-workspace-node:v0.27.1          "/usr/bin/entrypoint…"   4 weeks ago   Exited (0) 11 days ago               labspace-workspace-1
+f8bc29b29e21   dockersamples/labspace-cleaner:v0.27.1                 "node src/index.js"      4 weeks ago   Exited (1) 11 days ago               labspace-workspace-cleaner-1
+079b261aab08   mikesir87/docker-socket-proxy:v1.3.1                   "node src/index.mjs"     4 weeks ago   Exited (0) 11 days ago               labspace-socket-proxy-1
+61bcb791d4d8   hello-world                                            "/hello"                 6 weeks ago   Exited (0) 6 weeks ago               hopeful_neumann
+aca89056d103   hello-world                                            "/hello"                 6 weeks ago   Exited (0) 6 weeks ago               bold_banzai
