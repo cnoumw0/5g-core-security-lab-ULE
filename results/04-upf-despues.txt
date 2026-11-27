@@ -1,0 +1,10 @@
+ogstun: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1450
+        inet 192.168.100.1  netmask 255.255.255.0  destination 192.168.100.1
+        inet6 fe80::7f0f:e51c:ccab:30c5  prefixlen 64  scopeid 0x20<link>
+        inet6 2001:230:cafe::1  prefixlen 48  scopeid 0x0<global>
+        unspec 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  txqueuelen 500  (UNSPEC)
+        RX packets 8  bytes 672 (672.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 18  bytes 1152 (1.1 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+

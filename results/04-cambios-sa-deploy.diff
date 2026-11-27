@@ -1,0 +1,31 @@
+diff --git a/sa-deploy.yaml b/sa-deploy.yaml
+index 0217942..e68f6df 100644
+--- a/sa-deploy.yaml
++++ b/sa-deploy.yaml
+@@ -31,7 +31,7 @@ services:
+     expose:
+       - "9999/tcp"
+     ports:
+-      - "9999:9999/tcp"
++      - "127.0.0.1:9999:9999/tcp"
+     networks:
+       default:
+         ipv4_address: ${WEBUI_IP}
+@@ -289,7 +289,7 @@ services:
+     expose:
+       - "${METRICS_BIND_PORT}/tcp"
+     ports:
+-      - "${METRICS_BIND_PORT}:${METRICS_BIND_PORT}/tcp"
++      - "127.0.0.1:${METRICS_BIND_PORT}:${METRICS_BIND_PORT}/tcp"
+     networks:
+       default:
+         ipv4_address: ${METRICS_IP}
+@@ -313,7 +313,7 @@ services:
+     expose:
+       - "3000/tcp"
+     ports:
+-      - "3000:3000/tcp"
++      - "127.0.0.1:3000:3000/tcp"
+     networks:
+       default:
+         ipv4_address: ${GRAFANA_IP}

@@ -1,0 +1,60 @@
+Deploying component: 'ueransim-ue'
+UERANSIM v3.2.6
+[?2004h]0;root@fd358c432260: /UERANSIM/buildroot@fd358c432260:/UERANSIM/build# [2026-11-27 17:25:22.031] [nas] [[32minfo[m] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-27 17:25:22.031] [rrc] [[36mdebug[m] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-27 17:25:22.031] [nas] [[32minfo[m] Selected plmn[001/01]
+[2026-11-27 17:25:22.031] [rrc] [[32minfo[m] Selected cell plmn[001/01] tac[1] category[SUITABLE]
+[2026-11-27 17:25:22.031] [nas] [[32minfo[m] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-27 17:25:22.031] [nas] [[32minfo[m] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-27 17:25:22.031] [nas] [[36mdebug[m] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-27 17:25:22.031] [nas] [[36mdebug[m] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 17:25:22.031] [nas] [[36mdebug[m] Sending Initial Registration
+[2026-11-27 17:25:22.031] [nas] [[32minfo[m] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-27 17:25:22.031] [rrc] [[36mdebug[m] Sending RRC Setup Request
+[2026-11-27 17:25:22.031] [rrc] [[32minfo[m] RRC connection established
+[2026-11-27 17:25:22.031] [rrc] [[32minfo[m] UE switches to state [RRC-CONNECTED]
+[2026-11-27 17:25:22.031] [nas] [[32minfo[m] UE switches to state [CM-CONNECTED]
+[2026-11-27 17:25:22.044] [nas] [[36mdebug[m] Authentication Request received
+[2026-11-27 17:25:22.044] [nas] [[36mdebug[m] Sending Authentication Failure due to SQN out of range
+[2026-11-27 17:25:22.047] [nas] [[36mdebug[m] Authentication Request received
+[2026-11-27 17:25:22.049] [nas] [[36mdebug[m] Security Mode Command received
+[2026-11-27 17:25:22.049] [nas] [[36mdebug[m] Selected integrity[2] ciphering[0]
+[2026-11-27 17:25:22.059] [nas] [[36mdebug[m] Registration accept received
+[2026-11-27 17:25:22.059] [nas] [[32minfo[m] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-27 17:25:22.059] [nas] [[36mdebug[m] Sending Registration Complete
+[2026-11-27 17:25:22.059] [nas] [[32minfo[m] Initial Registration is successful
+[2026-11-27 17:25:22.059] [nas] [[36mdebug[m] Sending PDU Session Establishment Request
+[2026-11-27 17:25:22.059] [nas] [[36mdebug[m] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 17:25:22.264] [nas] [[36mdebug[m] Configuration Update Command received
+[2026-11-27 17:25:22.286] [nas] [[36mdebug[m] PDU Session Establishment Accept received
+[2026-11-27 17:25:22.286] [nas] [[32minfo[m] PDU Session establishment is successful PSI[1]
+[2026-11-27 17:25:22.301] [app] [[32minfo[m] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 192.168.100.2] is up.
+Deploying component: 'ueransim-ue'
+UERANSIM v3.2.6
+[2026-11-27 17:42:59.900] [nas] [[32minfo[m] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-27 17:42:59.900] [rrc] [[36mdebug[m] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-27 17:42:59.901] [nas] [[32minfo[m] Selected plmn[001/01]
+[2026-11-27 17:42:59.901] [rrc] [[32minfo[m] Selected cell plmn[001/01] tac[1] category[SUITABLE]
+[2026-11-27 17:42:59.901] [nas] [[32minfo[m] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-27 17:42:59.901] [nas] [[32minfo[m] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-27 17:42:59.901] [nas] [[36mdebug[m] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-27 17:42:59.901] [nas] [[36mdebug[m] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 17:42:59.901] [nas] [[36mdebug[m] Sending Initial Registration
+[2026-11-27 17:42:59.901] [nas] [[32minfo[m] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-27 17:42:59.901] [rrc] [[36mdebug[m] Sending RRC Setup Request
+[2026-11-27 17:42:59.901] [rrc] [[32minfo[m] RRC connection established
+[2026-11-27 17:42:59.901] [rrc] [[32minfo[m] UE switches to state [RRC-CONNECTED]
+[2026-11-27 17:42:59.901] [nas] [[32minfo[m] UE switches to state [CM-CONNECTED]
+[?2004h]0;root@fd358c432260: /UERANSIM/buildroot@fd358c432260:/UERANSIM/build# [2026-11-27 17:42:59.907] [nas] [[36mdebug[m] Authentication Request received
+[2026-11-27 17:42:59.909] [nas] [[36mdebug[m] Security Mode Command received
+[2026-11-27 17:42:59.909] [nas] [[36mdebug[m] Selected integrity[2] ciphering[0]
+[2026-11-27 17:42:59.914] [nas] [[36mdebug[m] Registration accept received
+[2026-11-27 17:42:59.914] [nas] [[32minfo[m] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-27 17:42:59.914] [nas] [[36mdebug[m] Sending Registration Complete
+[2026-11-27 17:42:59.914] [nas] [[32minfo[m] Initial Registration is successful
+[2026-11-27 17:42:59.914] [nas] [[36mdebug[m] Sending PDU Session Establishment Request
+[2026-11-27 17:42:59.914] [nas] [[36mdebug[m] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-27 17:43:00.121] [nas] [[36mdebug[m] Configuration Update Command received
+[2026-11-27 17:43:00.131] [nas] [[36mdebug[m] PDU Session Establishment Accept received
+[2026-11-27 17:43:00.131] [nas] [[32minfo[m] PDU Session establishment is successful PSI[1]
+[2026-11-27 17:43:00.151] [app] [[32minfo[m] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 192.168.100.3] is up.

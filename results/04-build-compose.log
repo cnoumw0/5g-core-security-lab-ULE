@@ -1,0 +1,112 @@
+ Image docker_metrics Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 584B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.90kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/ubuntu:jammy
+#3 DONE 0.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/ubuntu:jammy@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+#5 resolve docker.io/library/ubuntu:jammy@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb 0.0s done
+#5 CACHED
+
+#6 [2/2] RUN apt-get update &&     apt-get install -y wget &&     wget -q https://github.com/prometheus/prometheus/releases/download/v3.5.0/prometheus-3.5.0.linux-$(dpkg --print-architecture).tar.gz &&     tar xvfz prometheus-3.5.0.linux-$(dpkg --print-architecture).tar.gz
+#6 0.282 Get:1 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+#6 0.325 Get:2 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+#6 0.546 Get:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+#6 0.604 Get:4 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+#6 0.656 Get:5 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+#6 0.683 Get:6 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
+#6 0.792 Get:7 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+#6 1.308 Get:8 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+#6 1.315 Get:9 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8446 kB]
+#6 1.563 Get:10 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4900 kB]
+#6 1.697 Get:11 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1632 kB]
+#6 1.743 Get:12 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1331 kB]
+#6 1.747 Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+#6 1.750 Get:14 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+#6 1.750 Get:15 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+#6 14.77 Get:16 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8139 kB]
+#6 128.6 Get:17 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4564 kB]
+#6 170.0 Get:18 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [96.7 kB]
+#6 170.4 Fetched 49.7 MB in 2min 50s (292 kB/s)
+#6 170.4 Reading package lists...
+#6 171.1 Reading package lists...
+#6 171.8 Building dependency tree...
+#6 172.0 Reading state information...
+#6 172.1 The following additional packages will be installed:
+#6 172.1   ca-certificates libpsl5 openssl publicsuffix
+#6 172.2 The following NEW packages will be installed:
+#6 172.2   ca-certificates libpsl5 openssl publicsuffix wget
+#6 172.3 0 upgraded, 5 newly installed, 0 to remove and 4 not upgraded.
+#6 172.3 Need to get 1852 kB of archives.
+#6 172.3 After this operation, 3840 kB of additional disk space will be used.
+#6 172.3 Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 openssl amd64 3.0.2-0ubuntu1.30 [1186 kB]
+#6 173.0 Get:2 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 ca-certificates all 20260816ubuntu0.22.04.2 [140 kB]
+#6 173.0 Get:3 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpsl5 amd64 0.21.0-1.2build2 [58.4 kB]
+#6 173.0 Get:4 http://archive.ubuntu.com/ubuntu jammy/main amd64 publicsuffix all 20211207.1025-1 [129 kB]
+#6 173.0 Get:5 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 wget amd64 1.21.2-2ubuntu1.5 [339 kB]
+#6 173.1 debconf: delaying package configuration, since apt-utils is not installed
+#6 173.2 Fetched 1852 kB in 1s (2109 kB/s)
+#6 173.2 Selecting previously unselected package openssl.
+#6 173.2 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4393 files and directories currently installed.)
+#6 173.2 Preparing to unpack .../openssl_3.0.2-0ubuntu1.30_amd64.deb ...
+#6 173.2 Unpacking openssl (3.0.2-0ubuntu1.30) ...
+#6 173.2 Selecting previously unselected package ca-certificates.
+#6 173.2 Preparing to unpack .../ca-certificates_20260816ubuntu0.22.04.2_all.deb ...
+#6 173.2 Unpacking ca-certificates (20260816ubuntu0.22.04.2) ...
+#6 173.3 Selecting previously unselected package libpsl5:amd64.
+#6 173.3 Preparing to unpack .../libpsl5_0.21.0-1.2build2_amd64.deb ...
+#6 173.3 Unpacking libpsl5:amd64 (0.21.0-1.2build2) ...
+#6 173.3 Selecting previously unselected package publicsuffix.
+#6 173.3 Preparing to unpack .../publicsuffix_20211207.1025-1_all.deb ...
+#6 173.3 Unpacking publicsuffix (20211207.1025-1) ...
+#6 173.3 Selecting previously unselected package wget.
+#6 173.3 Preparing to unpack .../wget_1.21.2-2ubuntu1.5_amd64.deb ...
+#6 173.3 Unpacking wget (1.21.2-2ubuntu1.5) ...
+#6 173.3 Setting up libpsl5:amd64 (0.21.0-1.2build2) ...
+#6 173.3 Setting up wget (1.21.2-2ubuntu1.5) ...
+#6 173.3 Setting up openssl (3.0.2-0ubuntu1.30) ...
+#6 173.3 Setting up publicsuffix (20211207.1025-1) ...
+#6 173.4 Setting up ca-certificates (20260816ubuntu0.22.04.2) ...
+#6 173.7 Clearing symlinks in /etc/ssl/certs...
+#6 173.7 done.
+#6 173.7 Updating certificates in /etc/ssl/certs...
+#6 174.2 120 added, 0 removed; done.
+#6 174.3 Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+#6 174.3 Processing triggers for ca-certificates (20260816ubuntu0.22.04.2) ...
+#6 174.3 Updating certificates in /etc/ssl/certs...
+#6 174.7 0 added, 0 removed; done.
+#6 174.7 Running hooks in /etc/ca-certificates/update.d...
+#6 174.7 done.
+#6 187.6 prometheus-3.5.0.linux-amd64/
+#6 187.6 prometheus-3.5.0.linux-amd64/prometheus.yml
+#6 187.6 prometheus-3.5.0.linux-amd64/prometheus
+#6 188.2 prometheus-3.5.0.linux-amd64/NOTICE
+#6 188.2 prometheus-3.5.0.linux-amd64/LICENSE
+#6 188.2 prometheus-3.5.0.linux-amd64/promtool
+#6 DONE 189.0s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 11.0s done
+#7 exporting manifest sha256:53920552a637254f4ef3281e44d2c125281527163605d512ee866caec650f950 done
+#7 exporting config sha256:24a951953a5e3f2744f9d0dd49e6f1dcaf6045dec1692f9b900c979a8ec49709 done
+#7 exporting attestation manifest sha256:d0928f26cf0a8dbde14059d840cbfa27044f325936b9e2d490cb14ce18adcb67 done
+#7 exporting manifest list sha256:1c00626d5f668bd72339d743590ead1e987b72a52631840bbc4a77f5df094288 done
+#7 naming to docker.io/library/docker_metrics:latest done
+#7 unpacking to docker.io/library/docker_metrics:latest
+#7 unpacking to docker.io/library/docker_metrics:latest 1.7s done
+#7 DONE 12.7s
+
+#8 resolving provenance for metadata file
+#8 DONE 0.0s
+ Image docker_metrics Built 

@@ -1,0 +1,6 @@
+REPOSITORY        TAG       DIGEST                                                                    IMAGE ID       CREATED          SIZE
+docker_metrics    latest    sha256:1c00626d5f668bd72339d743590ead1e987b72a52631840bbc4a77f5df094288   1c00626d5f66   2 minutes ago    936MB
+docker_ueransim   latest    sha256:ecae89d9b74a41ac89f56eb272652bbe92ca077be37fd077f48216752e87c6e2   ecae89d9b74a   13 minutes ago   311MB
+docker_open5gs    latest    sha256:080b6abe70df7556e575827167b598b4491f84fda43d075df6745648fb19f65f   080b6abe70df   21 minutes ago   2.2GB
+mongo             6.0       sha256:8b6d8f5bbedb25cb73517b65cf99f13aeb75ad5b157a56c479287a840bbad3ac   8b6d8f5bbedb   6 months ago     1.1GB
+grafana/grafana   11.3.0    sha256:a0f881232a6fb71a0554a47d0fe2203b6888fe77f4cefb7ea62bed7eb54e13c3   a0f881232a6f   2 years ago      643MB

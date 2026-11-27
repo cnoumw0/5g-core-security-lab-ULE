@@ -1,0 +1,21 @@
+Deploying component: 'ueransim-gnb'
+[?2004h]0;root@b7b3ab7da48e: /UERANSIM/buildroot@b7b3ab7da48e:/UERANSIM/build# UERANSIM v3.2.6
+[2026-11-27 17:20:47.979] [sctp] [[32minfo[m] Trying to establish SCTP connection... (172.22.0.10:38412)
+[2026-11-27 17:20:47.981] [sctp] [[32minfo[m] SCTP connection established (172.22.0.10:38412)
+[2026-11-27 17:20:47.981] [sctp] [[36mdebug[m] SCTP association setup ascId[138]
+[2026-11-27 17:20:47.981] [ngap] [[36mdebug[m] Sending NG Setup Request
+[2026-11-27 17:20:47.988] [ngap] [[36mdebug[m] NG Setup Response received
+[2026-11-27 17:20:47.988] [ngap] [[32minfo[m] NG Setup procedure is successful
+[2026-11-27 17:25:22.031] [rrc] [[36mdebug[m] UE[1] new signal detected
+[2026-11-27 17:25:22.031] [rrc] [[32minfo[m] RRC Setup for UE[1]
+[2026-11-27 17:25:22.032] [ngap] [[36mdebug[m] Initial NAS message received from UE[1]
+[2026-11-27 17:25:22.058] [ngap] [[36mdebug[m] Initial Context Setup Request received
+[2026-11-27 17:25:22.286] [ngap] [[32minfo[m] PDU session resource(s) setup for UE[1] count[1]
+[2026-11-27 17:42:59.900] [rrc] [[36mdebug[m] UE[2] new signal detected
+[2026-11-27 17:42:59.901] [rrc] [[32minfo[m] RRC Setup for UE[2]
+[2026-11-27 17:42:59.901] [ngap] [[36mdebug[m] Initial NAS message received from UE[2]
+[2026-11-27 17:42:59.910] [ngap] [[36mdebug[m] UE Context Release Command received
+[2026-11-27 17:42:59.910] [rrc] [[32minfo[m] Releasing RRC connection for UE[1]
+[2026-11-27 17:42:59.914] [ngap] [[36mdebug[m] Initial Context Setup Request received
+[2026-11-27 17:43:00.131] [ngap] [[32minfo[m] PDU session resource(s) setup for UE[2] count[1]
+[2026-11-27 17:43:00.760] [rls] [[36mdebug[m] UE[1] signal lost

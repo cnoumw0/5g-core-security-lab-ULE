@@ -35,3 +35,13 @@ Herramientas: **Docker Bench for Security** (host, daemon y contenedores), **Tri
 ## Estado
 
 En curso: preparación del entorno y despliegue de la línea base.
+
+## Arrancar y detener el laboratorio
+
+Requisito: haber completado el despliegue descrito en
+[docs/04](docs/04-localizacion-despliegue.md).
+
+```bash
+./scripts/iniciar-laboratorio.sh   # arranca núcleo, gNB y UE y prueba el tráfico
+./scripts/detener-laboratorio.sh   # detiene todo y conserva los abonados
+```
